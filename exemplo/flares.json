@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "time": "2026-12-18T05:05Z",
+      "flux": 2.3e-05,
+      "duration_min": 42,
+      "longitude": -35
+    },
+    {
+      "time": "2026-12-18T09:58Z",
+      "flux": 0.00014,
+      "duration_min": 57,
+      "longitude": -12
+    }
+  ]
+}
